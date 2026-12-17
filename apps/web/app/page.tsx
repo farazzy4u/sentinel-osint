@@ -1,2 +1,2 @@
-import { Dashboard } from '@/components/Dashboard';
-export default function Home() { return <Dashboard />; }
+import { Observatory } from '@/components/Observatory';
+export default function Home() { return <Observatory />; }

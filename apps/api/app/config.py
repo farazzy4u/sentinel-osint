@@ -17,8 +17,8 @@ class Settings:
     environment: str = os.getenv("ENVIRONMENT", "development")
     database_url: str | None = os.getenv("DATABASE_URL")
     analyst_api_key: str | None = os.getenv("ANALYST_API_KEY")
-    allow_public_demo_writes: bool = _env_bool("ALLOW_PUBLIC_DEMO_WRITES", True)
-    allowed_origins_raw: str = os.getenv("ALLOWED_ORIGINS", "*")
+    allow_public_demo_writes: bool = _env_bool("ALLOW_PUBLIC_DEMO_WRITES", False)
+    allowed_origins_raw: str = os.getenv("ALLOWED_ORIGINS", "")
     source_timeout_seconds: float = float(os.getenv("SOURCE_TIMEOUT_SECONDS", "12"))
     max_live_items_per_source: int = int(os.getenv("MAX_LIVE_ITEMS_PER_SOURCE", "30"))
 
